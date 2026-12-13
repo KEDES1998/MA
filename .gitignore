@@ -1,0 +1,76 @@
+# =====================================================================
+#  DATEN — nichts aus 01_data wird versioniert
+#  (LSE-Mikrodaten des BFS, Datennutzungsvertrag)
+#  Nur die leere Ordnerstruktur (.gitkeep) bleibt im Repo.
+# =====================================================================
+01_data/**
+!01_data/**/
+!01_data/**/.gitkeep
+
+# Sicherheitsnetz: Datenformate nirgends im Repo committen
+*.csv
+*.parquet
+*.feather
+*.dta
+*.sav
+*.rds
+*.zip
+*.gz
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+# Ausnahme: aggregierte Ergebnistabellen dürfen rein
+!04_output/tables/*.csv
+
+# =====================================================================
+#  Python
+# =====================================================================
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.env
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# =====================================================================
+#  R
+# =====================================================================
+.Rhistory
+.RData
+.Rdata
+.Rproj.user/
+
+# =====================================================================
+#  LaTeX (05_thesis)
+# =====================================================================
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.log
+*.lot
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.xdv
+*.nav
+*.snm
+
+# =====================================================================
+#  OS / Editor
+# =====================================================================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
