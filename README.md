@@ -1,4 +1,4 @@
-# Masterarbeit (VWL, Universität Zürich)
+# Masterarbeit 
 
 Datengrundlage: Schweizerische Lohnstrukturerhebung (LSE) des BFS, Wellen 2008–2024.
 

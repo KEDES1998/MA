@@ -1,8 +1,3 @@
-# =====================================================================
-#  DATEN — nichts aus 01_data wird versioniert
-#  (LSE-Mikrodaten des BFS, Datennutzungsvertrag)
-#  Nur die leere Ordnerstruktur (.gitkeep) bleibt im Repo.
-# =====================================================================
 01_data/**
 !01_data/**/
 !01_data/**/.gitkeep
