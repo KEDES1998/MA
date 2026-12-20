@@ -67,6 +67,16 @@ In Notebooks (aus `03_notebooks/`) vorher:
 import sys; sys.path.insert(0, "../02_code")
 ```
 
+## Pipeline
+
+```bash
+python 02_code/01_load_lse.py   # CSV → intermediateData/lse_harmonisiert_{Jahr}.parquet
+python 02_code/02_plausi.py     # Plausi-Flags → intermediateData/lse_plausi_{Jahr}.parquet
+python 02_code/03_placebo.py    # Placebo-Check: Selbsttest + Split-Test («--modus scharf» nur ausdrücklich)
+```
+
+Daten im Notebook: `from utils.lse import read_waves; lse = read_waves(stage="plausi")`. Was wann gemacht wurde, steht in `PROTOCOL.md`.
+
 ## Konventionen
 
 - Skripte in `02_code/` laufen in Nummernreihenfolge und lesen/schreiben nur über `utils.paths`.

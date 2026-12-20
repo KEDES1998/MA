@@ -63,6 +63,18 @@ def lse_isco_file(year: int) -> Path | None:
     return path if path.exists() else None
 
 
+def lse_harmonised_file(year: int) -> Path:
+    """Harmonised wave (output of 01_load_lse.py)."""
+    _check_year(year)
+    return INTERMEDIATE_DATA_DIR / f"lse_harmonisiert_{year}.parquet"
+
+
+def lse_plausi_file(year: int) -> Path:
+    """Harmonised wave with plausibility flags (output of 02_plausi.py)."""
+    _check_year(year)
+    return INTERMEDIATE_DATA_DIR / f"lse_plausi_{year}.parquet"
+
+
 if __name__ == "__main__":
     print(f"ROOT_DIR: {ROOT_DIR}")
     for year in LSE_YEARS:

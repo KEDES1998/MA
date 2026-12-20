@@ -1,0 +1,61 @@
+{
+  "modus": "split",
+  "zeit": "2026-12-20T16:54:10",
+  "git_commit": "819ac1c",
+  "code_uncommitted": true,
+  "spez": {
+    "paare": [
+      [
+        2016,
+        2018
+      ],
+      [
+        2018,
+        2020
+      ]
+    ],
+    "schwellen": [
+      120000,
+      148200,
+      180000,
+      220000
+    ],
+    "split_wellen": [
+      2016,
+      2018,
+      2020
+    ],
+    "split_R": 20,
+    "lohn": "jahreslohn",
+    "gewicht": "gewicht",
+    "cluster": "firma",
+    "stichprobe": "plausibel & 18 <= alter <= 63 & jahreslohn > 0",
+    "q_raster": [
+      0.5,
+      0.995,
+      199
+    ],
+    "trend_grad": 1,
+    "B": 500,
+    "seed": 20261220,
+    "theta_inj": 1.0
+  },
+  "sd_volle_wellen": {
+    "120k": {
+      "firma": 10.3198,
+      "person": 2.0068
+    },
+    "148.2k": {
+      "firma": 10.5299,
+      "person": 2.5149
+    },
+    "180k": {
+      "firma": 11.2732,
+      "person": 3.3128
+    },
+    "220k": {
+      "firma": 13.5554,
+      "person": 4.8433
+    }
+  }
+}
